@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 255, 255, 255;
+  --white: #fafafa;
+  --blue: rgb(59 130 246 / 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: #fff;
+  background: #060b10;
+  font-size: 18px;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.page-height {
+  height: calc(100vh - 70px);
+}
+
+.arrow-container {
+  display: flex;
+  align-items: center;
+}
+
+.arrow-container:hover .line {
+  background-image: url("/assets/images/right-arrow.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 30px;
+  height: 30px;
+  transition: 300ms;
+}
+
+.line {
+  background-image: url("/assets/images/line.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  transition: 300ms;
+  width: 50px;
+  height: 10px;
+}
+
+.list {
+  list-style-image: url("/assets/images/double-arrow.svg");
+}
+
+.list li {
+  padding: 6px;
+}
+
+.ant-tabs-tab {
+  width: 50%;
+  color: #fff !important;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.ant-tabs-tab:hover {
+  color: #1677ff !important;
+}
+
+button {
+  outline: none;
+  border: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  cursor: pointer;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.toggleIcon {
+  background-image: url("/assets/images/menu.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 30px;
+  height: 30px;
+}
+
+.toggleIcon[data-ison="true"] {
+  background-image: url("/assets/images/close.svg");
+  transition: 300ms;
+}
+
+.progress-bar {
+  /* position: fixed;
+  top: 0;
+  left: 0;
+  right: 0; */
+  height: 10px;
+  background: var(--blue);
+  transform-origin: 0%;
+}
